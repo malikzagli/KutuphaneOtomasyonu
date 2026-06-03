@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" GroupingSetting="Access">
+  <Class Name="KutuphaneOtomasyonu.Models.Emanet" Collapsed="true">
+    <Position X="13.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAEQAQAAAAAAAAACCCAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Emanet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KutuphaneOtomasyonu.Models.Kitap" Collapsed="true">
+    <Position X="11.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAIAAAAAAAAAAgAAAACAAAAAAAAAAAQAAAAAAA=</HashCode>
+      <FileName>Models\Kitap.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KutuphaneOtomasyonu.Models.Uye" Collapsed="true">
+    <Position X="9.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAJAAACAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAABAAA=</HashCode>
+      <FileName>Models\Uye.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KutuphaneOtomasyonu.Form1" Collapsed="true">
+    <Position X="8.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAIAACAAAAAAQACAAAhCAAAAQAAAAAAAAAIAAAA=</HashCode>
+      <FileName>Forms\Form1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KutuphaneOtomasyonu.FormEmanet" Collapsed="true">
+    <Position X="6.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIBEAQAACIQAAgAAAiAAEgiwQRAQQAAAAAAAAIQAAQ=</HashCode>
+      <FileName>Forms\FormEmanet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="System.Windows.Forms.Form" Collapsed="true">
+    <Position X="6.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="KutuphaneOtomasyonu.Forms.FormKitap" Collapsed="true">
+    <Position X="10.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAAAAAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KutuphaneOtomasyonu.Forms.FormUye" Collapsed="true">
+    <Position X="3.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAIAEAAAACIUAAgAAAiIIEgCgAAAQAAAAAACAAAQAAA=</HashCode>
+      <FileName>Forms\FormUye.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="System.Object" Collapsed="true">
+    <Position X="11.25" Y="3" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
